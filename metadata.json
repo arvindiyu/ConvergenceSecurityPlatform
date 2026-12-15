@@ -1,0 +1,8 @@
+{
+  "name": "Convergence",
+  "description": "AI-powered cybersecurity control plane uniting SecureAICodeLibrary policy rules, Manthan multi-scanner ASOC triage, and the Open Cybersecurity Control Convergence Architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
